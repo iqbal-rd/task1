@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+}
+
+.card-container {
+    background-color: #fff;
+    padding: 25px; 
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    width: 370px; 
+    max-width: 90%;
+}
+
+.header-checkbox,
+.page-item {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    margin-bottom: 12px; 
+}
+
+
+.page-list .page-item {
+    padding-left: 0;
+}
+
+
+.divider {
+    border: none;
+    border-top: 1px solid #E5E7EB; 
+    margin: 15px 0; 
+}
+
+
+
+.done-button {
+    margin-top: 15px; 
+}
+
+
+input[type="checkbox"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #D1D5DB;
+    border-radius: 4px;
+   
+    margin-right: 0;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    position: relative;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+input[type="checkbox"]:checked {
+    background-color: #2563EB; 
+    border-color: #2563EB;    
+}
+
+/* Indikator centang */
+input[type="checkbox"]:checked::after {
+    content: '';
+    width: 6px;
+    height: 12px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+    position: absolute;
+    top: 2px;
+    left: 6px;
+}
+
+label {
+    font-size: 15px;
+    color: #374151;
+    cursor: pointer;
+    flex-grow: 1; 
+}
+
+.done-button {
+    background-color: #FACC15;
+    color: #1F2937;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px; 
+}
+
+.done-button:hover {
+    background-color: #EAB308;
+}
